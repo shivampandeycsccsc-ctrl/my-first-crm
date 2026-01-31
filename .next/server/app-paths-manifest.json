@@ -1,0 +1,15 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/email/gmail/route": "app/api/email/gmail/route.js",
+  "/api/email/sendgrid/route": "app/api/email/sendgrid/route.js",
+  "/api/leads/route": "app/api/leads/route.js",
+  "/api/sms/gupshup/route": "app/api/sms/gupshup/route.js",
+  "/api/sms/twilio/route": "app/api/sms/twilio/route.js",
+  "/auth/register/page": "app/auth/register/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/leads/page": "app/leads/page.js",
+  "/auth/login/page": "app/auth/login/page.js",
+  "/page": "app/page.js",
+  "/settings/page": "app/settings/page.js",
+  "/tasks/page": "app/tasks/page.js"
+}
